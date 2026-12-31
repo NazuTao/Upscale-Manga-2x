@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+bin/
+build/
+dist/
+config.json
+*.tmp
+_upscaled_2x/

@@ -1,0 +1,32 @@
+UPSCALE MANGA 2x
+
+USAR
+  Abre UpscaleManga.exe (tarda unos segundos en abrir).
+  1. Arrastra imagenes o una carpeta.
+  2. Elige un perfil a la izquierda.
+  3. Iniciar.
+  El resultado queda en la subcarpeta _upscaled_2x. Los originales no se tocan.
+
+  Si Windows avisa "Windows protegio su PC": Mas informacion > Ejecutar de todas formas
+  (el .exe no tiene firma digital).
+
+  En laptop con dos graficas: revisa que "Tarjeta grafica" sea la NVIDIA.
+
+CALIDAD
+  Waifu2x rapido    fiel en tramas y texto (recomendado)
+  Waifu2x CUNet     tinta mas limpia, mas lento
+  Real-CUGAN Pro    lineas mas limpias
+  Quitar ruido: 0 o 1. Valores altos borran tramas.
+
+  Paginas borrosas o capturas de web:
+    Baja calidad: suave    limpia y conserva grises
+    Baja calidad: fuerte   lineas muy nitidas, mas contraste, mas lento
+  Estos dos redibujan bordes y pueden borrar tramas finas: revisa el resultado.
+
+PERFILES
+  Reescalado basico  Ligero y rapido
+  Mejor calidad      Para paginas borrosas. Puede deformar el dibujo si esta muy borroso.
+  "Guardar actual..." crea tu propio perfil.
+
+Motores: github.com/nihui (waifu2x-ncnn-vulkan, realcugan-ncnn-vulkan), licencia MIT.
+github.com/xinntao/Real-ESRGAN, licencia BSD-3.
